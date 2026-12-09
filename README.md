@@ -46,7 +46,7 @@ Currently interested in Reinforcement Learning and Competitive Programming
 
 ## Featured Projects
 
-### [ DSP-Assisted Residual RF Denoising (Ongoing)](https://github.com/PenguinnSid/DSP-Assisted-Residual-RF-Denoising-)
+### [ DSP-Assisted Residual RF Denoising](https://github.com/PenguinnSid/DSP-Assisted-Residual-RF-Denoising-)
 
 A hybrid DSP + deep learning pipeline for removing residual noise from BPSK/QPSK RF signals under AWGN and Rayleigh fading.
 Simulated BPSK/QPSK signals with pulse shaping and added sample AWGN and Rayleigh fading.
